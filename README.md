@@ -33,7 +33,7 @@ native port of FSU pthreads 3.14, with real `threading`,
 `concurrent.futures` and a running asyncio event loop. It needs nothing
 extra at runtime, because the threads library is linked statically into the
 interpreter. It is at
-[Python-3.7.17-for-SCO-OpenServer-5](https://github.com/tachytelic/Python-3.7.17-for-SCO-OpenServer-5).
+[Python-3.7.17-for-SCO-OpenServer-5](https://github.com/scoexpert/Python-3.7.17-for-SCO-OpenServer-5).
 
 Stay on 3.6 if you want the smaller install, or if `--without-threads`
 behaviour is what you actually want: nothing in this build can be stalled by
@@ -63,9 +63,9 @@ What you don't get vs newer Python 3:
 
 ## Install
 
-> **Fresh SCO box?** Install [curl with TLS](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+> **Fresh SCO box?** Install [curl with TLS](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
 > first — that's the only file that needs to be transferred via `scp`.
-> After that, every release on tachytelic/* (including this one) fetches
+> After that, every release on scoexpert/* (including this one) fetches
 > over HTTPS from GitHub.
 
 The release tarball is ~35 MB compressed (~117 MB unpacked). Fetch and
@@ -73,7 +73,7 @@ extract directly on the SCO box:
 
 ```sh
 # On the SCO box (needs curl 7.88.1 installed — see curl-sco):
-/usr/local/bin/curl -LO https://github.com/tachytelic/Python-3.6.15-for-SCO-OpenServer-5/releases/download/v1.0.2/python-3.6.15-sco.tar.gz
+/usr/local/bin/curl -LO https://github.com/scoexpert/Python-3.6.15-for-SCO-OpenServer-5/releases/download/v1.0.2/python-3.6.15-sco.tar.gz
 gtar xzf python-3.6.15-sco.tar.gz
 # or with stock tools: gunzip -c python-3.6.15-sco.tar.gz | /usr/bin/tar xf -
 mv install /usr/local/python-3.6.15
@@ -90,7 +90,7 @@ Out of the box, `urllib.request.urlopen("https://...")` will fail with
 `CERTIFICATE_VERIFY_FAILED` because SCO has no system CA bundle. Two
 ways to fix:
 
-1. **Install [curl-sco](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+1. **Install [curl-sco](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
    too** — it ships Mozilla's CA bundle at `/usr/local/etc/ssl/cert.pem`,
    and the symlink Python's OpenSSL expects is just:
 
@@ -326,9 +326,9 @@ license — see [LICENSE](LICENSE).
 
 ## See also
 
-- [Python 3.4.10 for SCO](https://github.com/tachytelic/Python-3.4.10-for-SCO-OpenServer-5)
+- [Python 3.4.10 for SCO](https://github.com/scoexpert/Python-3.4.10-for-SCO-OpenServer-5)
   — the older sibling, no f-strings or new stdlib but slightly smaller.
-- [curl-7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
+- [curl-7.88.1 for SCO](https://github.com/scoexpert/curl-7.88.1-for-SCO-OpenServer-5)
   — provides the CA bundle this build needs for HTTPS verification.
 - [More SCO OpenServer 5 binaries](https://scoexpert.com/guides/sco-openserver-5-binaries/)
   — bash, rsync, tar, wget, lzop, … plus notes on running these
