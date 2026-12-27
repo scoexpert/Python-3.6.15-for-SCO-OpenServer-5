@@ -1,5 +1,7 @@
 # Python 3.6.15 for SCO OpenServer 5
 
+> **All our Python 3 versions are now in one place: [Python for SCO OpenServer 5](https://github.com/scoexpert/Python-for-SCO-OpenServer-5).** Use Python 3.14 for anything new. This 3.6.15 page is kept for its notes and source changes, and its downloads still work.
+
 A working build of [Python 3.6.15](https://www.python.org/) (Sept 2021,
 final 3.6 release) for **SCO OpenServer 5.0.7**, including TLS via
 statically-linked OpenSSL 1.0.2q.
